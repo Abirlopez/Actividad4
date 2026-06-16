@@ -30,14 +30,14 @@ formulario.addEventListener("submit", (e) => {
     esValido = false;
   }
 
-  //const paisVal = paisSelect.value;
+  
   const paisVal = pais.value;
   if (paisVal === "") {
     alert("Debe seleccionar un país.");
     esValido = false;
   }
 
-  //if (!terminosCheckbox.checked)
+  
   if (!terminos.checked) {
     alert("Debe aceptar los términos para continuar.");
     esValido = false;
