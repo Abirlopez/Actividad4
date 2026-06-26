@@ -8,38 +8,46 @@ formulario.addEventListener("submit", (e) => {
   const edad = document.getElementById("edad");
   const pais = document.getElementById("pais");
   const terminos = document.getElementById("terminos");
+  const mensajeError =document.getElementById("mensajeError");
 
   let esValido = true;
 
+
+    if (mensajeError) {
+      mensajeError.textContent = "";
+      mensajeError.style.color = "red";
+    }
+
   const nombreVal = nombre.value.trim();
   if (nombreVal.length < 5) {
-    alert("El nombre debe tener al menos 5 caracteres.");
+    mensajeError.textContent = "El nombre debe tener al menos 5 letras.";
     esValido = false;
   }
 
   const emailVal = email.value.trim();
   const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (!regexEmail.test(emailVal)) {
-    alert("Debe ingresar un correo electrónico válido.");
+    mensajeError.textContent = "El formato de correo electronico no es valido."
     esValido = false;
   }
 
   const edadVal = parseInt(edad.value);
   if (isNaN(edadVal) || edadVal < 18 || edadVal > 60) {
-    alert("La edad debe estar comprendida entre 18 y 60 años.");
+    mensajeError.textContent = "La edad debe estar comprendida entre 18 y 60 años. "
     esValido = false;
   }
 
   
   const paisVal = pais.value;
   if (paisVal === "") {
-    alert("Debe seleccionar un país.");
+    mensajeError.textContent = "Debe seleccionar un pais."
     esValido = false;
   }
 
   
   if (!terminos.checked) {
-    alert("Debe aceptar los términos para continuar.");
+    mensajeError
+    mensajeError.textContent = "Debe aceptar los terminos y condiciones para continuar."
     esValido = false;
   }
 

@@ -12,22 +12,22 @@
         <form id="formulario" action="../pages/registro.html" method="GET">
             <div class="campo">
                 <label for="nombre">Nombre completo (mínimo 5 caracteres):</label>
-                <input type="text" id="nombre" required placeholder="Ingrese su nombre">
+                <input type="text" id="nombre" placeholder="Ingrese su nombre">
             </div>
 
             <div class="campo">
                 <label for="email">Correo electrónico:</label>
-                <input type="email" id="email" required placeholder="Ingrese su correo electronico">
+                <input type="email" id="email" placeholder="Ingrese su correo electronico">
             </div>
 
             <div class="campo">
                 <label for="edad">Edad (18 a 60 años):</label>
-                <input type="number" id="edad" required placeholder="Ingrese su edad">
+                <input type="number" id="edad" placeholder="Ingrese su edad">
             </div>
 
             <div class="campo">
                 <label for="pais">País de residencia:</label>
-                <select id="pais" required>
+                <select id="pais">
                     <option value="">Seleccione un país</option>
                     <option value="Argentina">Argentina</option>
                     <option value="España">España</option>
@@ -38,12 +38,14 @@
             </div>
 
             <div class="campo-checkbox">
-                <input type="checkbox" id="terminos" required>
+                <input type="checkbox" id="terminos">
                 <label for="terminos">Acepto los términos y condiciones</label>
             </div>
+            
 
             <button type="submit">Enviar Registro</button>
         </form>
+        <p id="mensajeError"></p>
     </main>
     <script src="./js/form.js"></script>
     
